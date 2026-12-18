@@ -310,5 +310,17 @@
 <ul><li>In live Codex mode, a detected account change or sign-out no longer keeps the previous account’s limits, trends or alerts. Existing account pins and hidden rows stay in place.</li><li>Codex chooses its own limit deterministically and handles weekly-only and reversed windows. Monthly and other known-length windows use their actual duration for pace.</li><li>One temporary automatic network failure stays quiet while the previous reading is fresh. Manual refresh errors still appear immediately.</li><li>Public status notices distinguish Codex incidents from broader OpenAI issues and show when status could not be checked.</li><li>Malformed Boolean numbers from provider data no longer appear as percentages or timestamps.</li></ul>]]></description>
       <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.4.3/NachoLimits.dmg" length="9140158" type="application/octet-stream" sparkle:edSignature="TJI0jzq8Vh7R1PjNd8GKBms1OIPF2ny7pIkJ5rhZiiaacdBgsusZS/cLfee+KUhwmHUGdccbSCmcYvVTchUOBQ=="/>
     </item>
+    <item>
+      <title>Nacho Limits 0.4.4</title>
+      <pubDate>Fri, 18 Dec 2026 00:29:25 GMT</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>New</h3>
+<ul><li>OpenCode Go: add your Go key in Settings to see the 5-hour, weekly and monthly usage of your subscription.</li><li>The first warning level is now a setting (50–90%, 80% by default), and it can also send a notification.</li><li>The Anthropic API spend script counts from the day and hour your API credit renews, and leaves Claude Code out of the total. Set `RESET_DAY` and `RESET_HOUR_UTC` at the top of the script.</li></ul>
+<h3>Fixes</h3>
+<ul><li>The ready-made spend scripts now pass your admin key to curl privately instead of on the command line. Installed copies are upgraded automatically: your budget lines are kept and the old file is saved as `.bak`. Copies you edited are left alone.</li><li>The spend scripts no longer report a partial total when a page fails, and rate limits are shown as errors instead of switching to a different report.</li></ul>]]></description>
+      <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.4.4/NachoLimits.dmg" length="9281498" type="application/octet-stream" sparkle:edSignature="J0VJY2UqKE5r+76jOiwfdP2VM/BKuWVLvXTyqvVQGdOVB750he0hRtLAgFy4B1WlpJXuoUeIXOCYprOnEMCwCw=="/>
+    </item>
   </channel>
 </rss>
