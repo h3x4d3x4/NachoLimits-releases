@@ -322,5 +322,15 @@
 <ul><li>The ready-made spend scripts now pass your admin key to curl privately instead of on the command line. Installed copies are upgraded automatically: your budget lines are kept and the old file is saved as `.bak`. Copies you edited are left alone.</li><li>The spend scripts no longer report a partial total when a page fails, and rate limits are shown as errors instead of switching to a different report.</li></ul>]]></description>
       <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.4.4/NachoLimits.dmg" length="9281498" type="application/octet-stream" sparkle:edSignature="J0VJY2UqKE5r+76jOiwfdP2VM/BKuWVLvXTyqvVQGdOVB750he0hRtLAgFy4B1WlpJXuoUeIXOCYprOnEMCwCw=="/>
     </item>
+    <item>
+      <title>Nacho Limits 0.4.5</title>
+      <pubDate>Fri, 18 Dec 2026 01:48:58 GMT</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixes</h3>
+<ul><li>A reset more than a week away now shows its date (&quot;resets Jan 3&quot;) instead of a weekday, which read as this week. This mostly affected OpenCode Go&#x27;s monthly limit.</li><li>OpenCode Go: a 5-hour window you haven&#x27;t used yet shows &quot;starts on first use&quot; instead of a countdown that kept moving.</li><li>OpenCode Go: the list&#x27;s Week column shows the monthly usage, labelled &quot;month&quot;, when it is higher than the weekly usage, so the limit you will hit first is visible.</li><li>OpenCode Go: the monthly usage now gets a pace like Copilot&#x27;s month, so its percentage turns amber when your use would run it out before the cycle ends. It can then also be the limit shown in the menu bar and widgets, and the on-pace notification (when turned on) can fire for it once per month.</li></ul>]]></description>
+      <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.4.5/NachoLimits.dmg" length="9333523" type="application/octet-stream" sparkle:edSignature="VYveCcXiAoo7h+yee+Gx3JlBINsZMQ/Yqlw5SRff9vi6+rPI2aUw1IfwRKFAg+v3TxzdAb57QPn6ynpGhgw4Ag=="/>
+    </item>
   </channel>
 </rss>
