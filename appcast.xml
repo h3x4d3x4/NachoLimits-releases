@@ -332,5 +332,17 @@
 <ul><li>A reset more than a week away now shows its date (&quot;resets Jan 3&quot;) instead of a weekday, which read as this week. This mostly affected OpenCode Go&#x27;s monthly limit.</li><li>OpenCode Go: a 5-hour window you haven&#x27;t used yet shows &quot;starts on first use&quot; instead of a countdown that kept moving.</li><li>OpenCode Go: the list&#x27;s Week column shows the monthly usage, labelled &quot;month&quot;, when it is higher than the weekly usage, so the limit you will hit first is visible.</li><li>OpenCode Go: the monthly usage now gets a pace like Copilot&#x27;s month, so its percentage turns amber when your use would run it out before the cycle ends. It can then also be the limit shown in the menu bar and widgets, and the on-pace notification (when turned on) can fire for it once per month.</li></ul>]]></description>
       <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.4.5/NachoLimits.dmg" length="9333523" type="application/octet-stream" sparkle:edSignature="VYveCcXiAoo7h+yee+Gx3JlBINsZMQ/Yqlw5SRff9vi6+rPI2aUw1IfwRKFAg+v3TxzdAb57QPn6ynpGhgw4Ag=="/>
     </item>
+    <item>
+      <title>Nacho Limits 0.4.6</title>
+      <pubDate>Sun, 20 Dec 2026 00:29:34 GMT</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>New</h3>
+<ul><li>Credits: a script that sends both a share used and an amount now shows as money. You see the dollars left, a bar for the share used, when the credit renews, what you spend per day, and about how much would go unused at your current pace.</li><li>Scripts can send `starts_at` with `resets_at`, so a credit&#x27;s forecast covers its whole period.</li><li>The Anthropic API spend script shows the dollars left. To follow a second organization, copy the script and set `KEY_ACCOUNT` to the name its key has in your Keychain. Installed copies you haven&#x27;t edited are upgraded automatically: your settings are kept and the old file is saved as `.bak`.</li><li>`nacho --json` has two new fields for credits, `creditLeft` and `creditCurrency`.</li></ul>
+<h3>Fixes</h3>
+<ul><li>Run-out times that aren&#x27;t today now say the day or how long is left, instead of only a clock time.</li><li>The Anthropic API spend script shows an error when it gets a cost it can&#x27;t read, instead of counting it as zero.</li><li>A script that sends an absurdly large number can no longer crash the app.</li><li>Amounts written with a decimal comma (&quot;12,50&quot;) are read correctly.</li><li>Meters: each row has its own name, so two Claude accounts no longer look the same. Script rows no longer end in &quot;· script&quot;.</li><li>Balances use the same currency format everywhere.</li></ul>]]></description>
+      <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.4.6/NachoLimits.dmg" length="9512647" type="application/octet-stream" sparkle:edSignature="MCEXGQMVElyrNg5Pz7e3GG58ZL55ehJCjkwY/ux/7eXzbdeLQ1BWgAILQneup2qsXBfUWFBRdA2+aa5Y9kbnBw=="/>
+    </item>
   </channel>
 </rss>
