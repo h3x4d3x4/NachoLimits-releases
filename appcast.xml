@@ -344,5 +344,17 @@
 <ul><li>Run-out times that aren&#x27;t today now say the day or how long is left, instead of only a clock time.</li><li>The Anthropic API spend script shows an error when it gets a cost it can&#x27;t read, instead of counting it as zero.</li><li>A script that sends an absurdly large number can no longer crash the app.</li><li>Amounts written with a decimal comma (&quot;12,50&quot;) are read correctly.</li><li>Meters: each row has its own name, so two Claude accounts no longer look the same. Script rows no longer end in &quot;· script&quot;.</li><li>Balances use the same currency format everywhere.</li></ul>]]></description>
       <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.4.6/NachoLimits.dmg" length="9512647" type="application/octet-stream" sparkle:edSignature="MCEXGQMVElyrNg5Pz7e3GG58ZL55ehJCjkwY/ux/7eXzbdeLQ1BWgAILQneup2qsXBfUWFBRdA2+aa5Y9kbnBw=="/>
     </item>
+    <item>
+      <title>Nacho Limits 0.4.7</title>
+      <pubDate>Sun, 20 Dec 2026 12:57:13 GMT</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>0.4.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>New</h3>
+<ul><li>NanoGPT: what your account spent this month now shows beside the balance, in the open panel&#x27;s list, Meters, and `nacho`. Nacho adds up every drop in the balance, so it covers all your keys. It starts counting when you update (&quot;spent since Dec 20&quot;) and starts again each month, or when you save a different key. It needs an API key: a usage-only token can&#x27;t read the balance.</li><li>The total is worked out from the balance, so it can be slightly off: spending right around a top-up can be missed, and refunds aren&#x27;t taken off.</li><li>`nacho --json` has two new fields, `spent` and `spentSince`.</li></ul>
+<h3>Fixes</h3>
+<ul><li>Saving a different API key clears the old key&#x27;s readings straight away.</li></ul>]]></description>
+      <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.4.7/NachoLimits.dmg" length="9836106" type="application/octet-stream" sparkle:edSignature="+V+xomb+7D1gkj8DD/FrelmkL2PSZlPgX6YKedLESE8CY209WsnfVggRkNJmCVdBMgcUCo4yDx03ydZFB43lAw=="/>
+    </item>
   </channel>
 </rss>
