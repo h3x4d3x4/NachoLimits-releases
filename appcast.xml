@@ -356,5 +356,19 @@
 <ul><li>Saving a different API key clears the old key&#x27;s readings straight away.</li></ul>]]></description>
       <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.4.7/NachoLimits.dmg" length="9836106" type="application/octet-stream" sparkle:edSignature="+V+xomb+7D1gkj8DD/FrelmkL2PSZlPgX6YKedLESE8CY209WsnfVggRkNJmCVdBMgcUCo4yDx03ydZFB43lAw=="/>
     </item>
+    <item>
+      <title>Nacho Limits 0.5.0</title>
+      <pubDate>Thu, 24 Dec 2026 15:02:16 GMT</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>New</h3>
+<ul><li>Several Gemini accounts. Each Google account you sign into in the Antigravity CLI keeps its own numbers and its own row, and you can name them in Settings &gt; Accounts. Before, switching account replaced the numbers of the last one.</li><li>Alerts on your phone, if you want them. Turn on &quot;Send alerts to my phone&quot; in Settings &gt; Alerts and subscribe to the topic in the free ntfy app. Reset alerts are handed over ahead of time, so they arrive even when this Mac is asleep. Only the alert&#x27;s text is sent, never keys or sign-ins. Off by default; you can use your own ntfy server.</li><li>Every view now ends with one line that says which account to use next and how much of it is used, with one button that continues your conversation there or launches Claude Code on that account.</li><li>Each account leads with the limit that stops it first: the 5-hour window, or the week when that runs out sooner.</li></ul>
+<h3>Better</h3>
+<ul><li>Settings &gt; Accounts: one line per account and key, with when it was last updated.</li><li>Settings &gt; Alerts: when to alert, on this Mac and on your phone, in that order.</li><li>One colour rule in every view, the menu bar and the widgets: amber on pace to run out or from 80%, red from 95%.</li><li>The open view shows its name, charts have round hours and a labelled reset, and the week view explains each day when you hover over it.</li></ul>
+<h3>Fixes</h3>
+<ul><li>An account stopped by a full week is no longer suggested, even when only the 5-hour window counts for switching.</li><li>Codex and OpenCode Go: a limit you haven&#x27;t used yet now says &quot;starts on first use&quot; instead of a reset time that kept moving. Nacho counted each of those moves as a finished window, so &quot;Reset N× today&quot; was far too high. Updating also takes those false windows out of the saved history; windows you did use are kept.</li><li>The notification that a window you used a lot has reset now comes every time, also when it happens twice on the same day.</li></ul>]]></description>
+      <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.5.0/NachoLimits.dmg" length="10485170" type="application/octet-stream" sparkle:edSignature="fqO8EJBc3yxougZUc5s1+bamrkTpsfJPAtQPpyqgJDLPMxjY9E/Njuz0U0jqiGRMvZ0XmY1EpbH3er7NxrmfBg=="/>
+    </item>
   </channel>
 </rss>
