@@ -370,5 +370,17 @@
 <ul><li>An account stopped by a full week is no longer suggested, even when only the 5-hour window counts for switching.</li><li>Codex and OpenCode Go: a limit you haven&#x27;t used yet now says &quot;starts on first use&quot; instead of a reset time that kept moving. Nacho counted each of those moves as a finished window, so &quot;Reset N× today&quot; was far too high. Updating also takes those false windows out of the saved history; windows you did use are kept.</li><li>The notification that a window you used a lot has reset now comes every time, also when it happens twice on the same day.</li></ul>]]></description>
       <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.5.0/NachoLimits.dmg" length="10485170" type="application/octet-stream" sparkle:edSignature="fqO8EJBc3yxougZUc5s1+bamrkTpsfJPAtQPpyqgJDLPMxjY9E/Njuz0U0jqiGRMvZ0XmY1EpbH3er7NxrmfBg=="/>
     </item>
+    <item>
+      <title>Nacho Limits 0.5.1</title>
+      <pubDate>Thu, 24 Dec 2026 19:33:13 GMT</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Better</h3>
+<ul><li>Gemini use counts even when agy runs without its window, from a script for example. While Gemini is connected, Nacho asks agy for your usage in the background, as often as you chose under &quot;Ask these services every&quot;. This needs agy 1.5.28 or later and covers the account agy is signed into; your other Google accounts keep their last numbers.</li></ul>
+<h3>Fixes</h3>
+<ul><li>The alert that suggests another account is now in Portuguese on a Portuguese system, on this Mac and on your phone. It always came in English.</li><li>A new API key starts clean. The old key&#x27;s chart, reset times and alerts used to stay, and could be compared with another account&#x27;s numbers.</li><li>A new agy window that hasn&#x27;t been used yet no longer sets a Gemini limit back to 0%.</li></ul>]]></description>
+      <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.5.1/NachoLimits.dmg" length="10689841" type="application/octet-stream" sparkle:edSignature="/1qPZ2KB+eKCd/cPBr/+5L5sWkR+FRb3lWvassFR7sUdqolMRiolNstjKr/AZIimnqk2uBGZTqZTIRnwy1U2Ag=="/>
+    </item>
   </channel>
 </rss>
