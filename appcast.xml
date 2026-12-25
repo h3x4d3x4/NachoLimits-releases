@@ -382,5 +382,19 @@
 <ul><li>The alert that suggests another account is now in Portuguese on a Portuguese system, on this Mac and on your phone. It always came in English.</li><li>A new API key starts clean. The old key&#x27;s chart, reset times and alerts used to stay, and could be compared with another account&#x27;s numbers.</li><li>A new agy window that hasn&#x27;t been used yet no longer sets a Gemini limit back to 0%.</li></ul>]]></description>
       <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.5.1/NachoLimits.dmg" length="10689841" type="application/octet-stream" sparkle:edSignature="/1qPZ2KB+eKCd/cPBr/+5L5sWkR+FRb3lWvassFR7sUdqolMRiolNstjKr/AZIimnqk2uBGZTqZTIRnwy1U2Ag=="/>
     </item>
+    <item>
+      <title>Nacho Limits 0.5.2</title>
+      <pubDate>Fri, 25 Dec 2026 01:45:25 GMT</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>New</h3>
+<ul><li>Rename Codex, OpenCode Go, NanoGPT, GitHub Copilot, OpenRouter, DeepSeek and Kimi, like your Claude and Gemini accounts. Right-click a row and choose Rename…, or click the name in Settings &gt; Accounts. Their history, pins and alerts stay as they are. Leave the name blank to get the original back.</li></ul>
+<h3>Better</h3>
+<ul><li>When another account already has the name you type, Nacho says so. It used to keep the old name without a word.</li></ul>
+<h3>Fixes</h3>
+<ul><li>A reset alert already scheduled for your phone uses the new name after you rename its account.</li></ul>]]></description>
+      <enclosure url="https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v0.5.2/NachoLimits.dmg" length="10857450" type="application/octet-stream" sparkle:edSignature="hqQ/Y4im5M7ykMSDAzhbwcXnmEzC3ofdXAOySDEG5rQ0z8HFGbAcY6bRFEkO+UGrjEeako9fcZt4a07epevmBw=="/>
+    </item>
   </channel>
 </rss>
