@@ -3,7 +3,7 @@
 <h1 align="center">Nacho Limits</h1>
 <p align="center"><b>Your AI limits. Nacho problem.</b></p>
 
-Your AI plan limits in the MacBook notch: how much of each window you've used, when you'll run out at your current pace, and which account still has room. Free, for macOS 15 or later.
+Your AI plan limits in the MacBook notch: how much of each window you've used, when you'll run out at your current pace, and which account still has room. Free, for macOS 15 or later, with a [Windows 11 version](https://nacholimits.hexadexa.io/) on the website.
 
 This repository hosts the signed, notarized releases and the update feed (`appcast.xml`) the app reads. Website: https://nacholimits.hexadexa.io
 
@@ -26,6 +26,7 @@ The app updates itself (Settings > General). On first launch it opens in the not
 
 - **Claude** (any number of accounts), from Claude Code's own status line
 - **Codex**, from its session logs on your Mac
+- **Gemini** (several accounts), through the Antigravity CLI
 - **GitHub Copilot** premium requests, **OpenRouter**, **NanoGPT**, **DeepSeek** and **Kimi**, with your own keys
 - **Anything else** through small scripts that print JSON ([how](https://nacholimits.hexadexa.io/scripts)), including ready-made ones for Anthropic and OpenAI API spend
 
